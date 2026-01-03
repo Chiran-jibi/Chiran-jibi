@@ -1,5 +1,5 @@
 # 💫 About Me:
-i am chiranjibi pradhan<br>i am currently a student in mca<br>i am currently learning data scince with ge ai/ml<br>i am looking to be an ai/ml engineer
+Hi there muslef chiranjibi pradhan<br>i am a student in mca<br>i am currently learning data scince with gen ai/ml<br>i am looking to be an ai/ml engineer
 
 
 ## 🌐 Socials:
